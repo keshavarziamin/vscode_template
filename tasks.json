@@ -1,0 +1,66 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "PPM: Configure IoT",
+            "type": "shell",
+            "command": "ppm",
+            "args": [
+                "--config",
+                "Debug",
+                "--project",
+                "IoT"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "PPM: Build Debug",
+            "type": "shell",
+            "command": "ppm",
+            "args": [
+                "--build",
+                "Debug"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "PPM: Test Debug",
+            "type": "shell",
+            "command": "ppm",
+            "args": [
+                "--test",
+                ✔ "Unit"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },{
+            "label": "PPM: Full Debug Flow",
+            "dependsOn": [
+                "PPM: Configure IoT",
+                "PPM: Build Debug",
+                "PPM: Test Debug"
+            ],
+            "dependsOrder": "sequence",
+            "type": "shell",
+            "command": "echo",
+            "args": [
+                "PPM flow completed"
+            ]
+        }
+    ]
+}

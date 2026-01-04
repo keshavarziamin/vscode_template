@@ -1,0 +1,42 @@
+{
+    "cmake.useCMakePresets": "always",
+    "cmake.configureOnEdit": false,
+    "editor.fontFamily": "Iosevka Nerd Font",
+    "editor.fontSize": 16,
+    "editor.fontWeight": "500",
+    "editor.formatOnPaste": true,
+    "editor.tabSize": 4,
+    "editor.tokenColorCustomizations": {
+        "types": "#3eb4f8",
+        "keywords": "#3eb4f8",
+        "textMateRules": [
+            {
+                "scope": [
+                    ""
+                ],
+                "settings": {
+                    "fontStyle": "italic"
+                },
+            },
+        
+        ]
+    },
+    "editor.semanticTokenColorCustomizations": {
+        "rules": {
+            "variable": "#cccbcb",
+            "property": "#cccbcb"
+        }
+    },
+    "terminal.integrated.fontFamily": "Iosevka Nerd Font",
+    "terminal.integrated.fontSize": 16,
+    "terminal.integrated.fontWeight": "500",
+    "terminal.integrated.suggest.inlineSuggestion": true,
+    "terminal.integrated.suggest.enabled": true,
+    "cmake.configureOnOpen": false,
+    "cmake.automaticReconfigure": false,
+    "cmakeExplorer.autodetectBuildDirs": true,
+    "cmakeIntelliSence.loggingLevel": "debug",
+    "workbench.colorTheme": "GitHub Dark",
+    "idf.pythonInstallPath": "/usr/bin/python3",
+    "C_Cpp.errorSquiggles": "disabled",
+}
