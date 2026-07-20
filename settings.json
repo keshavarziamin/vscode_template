@@ -1,7 +1,7 @@
 {
     "cmake.useCMakePresets": "always",
     "cmake.configureOnEdit": false,
-    "editor.fontFamily": "Iosevka Nerd Font",
+    "editor.fontFamily": "Iosevka Nerd Font Mono",
     "editor.fontSize": 16,
     "editor.fontWeight": "500",
     "editor.formatOnPaste": true,
@@ -27,16 +27,15 @@
             "property": "#cccbcb"
         }
     },
-    "terminal.integrated.fontFamily": "Iosevka Nerd Font",
+    "terminal.integrated.fontFamily": "Iosevka Nerd Font Mono",
     "terminal.integrated.fontSize": 16,
     "terminal.integrated.fontWeight": "500",
-    "terminal.integrated.suggest.inlineSuggestion": true,
+    "terminal.integrated.suggest.inlineSuggestion": "alwaysOnTop",
     "terminal.integrated.suggest.enabled": true,
     "cmake.configureOnOpen": false,
     "cmake.automaticReconfigure": false,
     "cmakeExplorer.autodetectBuildDirs": true,
-    "cmakeIntelliSence.loggingLevel": "debug",
+    "cmakeIntelliSense.loggingLevel": "debug",
     "workbench.colorTheme": "GitHub Dark",
-    "idf.pythonInstallPath": "/usr/bin/python3",
     "C_Cpp.errorSquiggles": "disabled",
 }
