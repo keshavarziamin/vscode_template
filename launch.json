@@ -81,6 +81,22 @@
                     "ignoreFailures": true
                 }
             ]
+        },
+        {
+            "name": "Debug engin",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/engin",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "setupCommands": [
+                {
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
         }
     ],
+    
 }

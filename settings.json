@@ -36,6 +36,6 @@
     "cmake.automaticReconfigure": false,
     "cmakeExplorer.autodetectBuildDirs": true,
     "cmakeIntelliSense.loggingLevel": "debug",
-    "workbench.colorTheme": "GitHub Dark",
+    "workbench.colorTheme": "GitHub Dark Dimmed",
     "C_Cpp.errorSquiggles": "disabled",
 }
