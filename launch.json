@@ -83,10 +83,11 @@
             ]
         },
         {
-            "name": "Debug engin",
+            "name": "Debug engine",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/build/engin",
+            "program": "${workspaceFolder}/build/debug/engine",
+            "preLaunchTask": "CMake: build",
             "cwd": "${workspaceFolder}",
             "MIMode": "gdb",
             "miDebuggerPath": "/usr/bin/gdb",

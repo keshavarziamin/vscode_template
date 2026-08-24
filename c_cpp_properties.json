@@ -1,36 +1,17 @@
 {
   "configurations": [
     {
-      "name": "Linux (CMake)",
-      "configurationProvider": "ms-vscode.cmake-tools",
-      "compilerPath": "/usr/bin/gcc",
+      "name": "Linux",
+      "compileCommands": "${workspaceFolder}/build/debug/compile_commands.json",
+      "compilerPath": "/usr/bin/g++",
+      "includePath": [
+        "${workspaceFolder}/src/core/include",
+        "${workspaceFolder}/src/ingest/include",
+        "${workspaceFolder}/**"
+      ],
       "cStandard": "c11",
-      "cppStandard": "c++17",
+      "cppStandard": "c++20",
       "intelliSenseMode": "linux-gcc-x64"
-    },
-    {
-      "name": "Linux (compile_commands)",
-      "compileCommands": "${command:cmake.buildDirectory}/compile_commands.json",
-      "compilerPath": "/usr/bin/gcc",
-      "cStandard": "c11",
-      "cppStandard": "c++17",
-      "intelliSenseMode": "linux-gcc-x64"
-    },
-    {
-      "name": "Mac (CMake)",
-      "configurationProvider": "ms-vscode.cmake-tools",
-      "compilerPath": "/usr/bin/clang",
-      "cStandard": "c11",
-      "cppStandard": "c++17",
-      "intelliSenseMode": "macos-clang-arm64"
-    },
-    {
-      "name": "Win32 (CMake)",
-      "configurationProvider": "ms-vscode.cmake-tools",
-      "compilerPath": "C:/msys64/mingw64/bin/gcc.exe",
-      "cStandard": "c11",
-      "cppStandard": "c++17",
-      "intelliSenseMode": "windows-gcc-x64"
     }
   ],
   "version": 4,

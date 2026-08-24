@@ -1,6 +1,13 @@
 {
     "cmake.useCMakePresets": "always",
+    "cmake.preferredGenerators": [
+        "Unix Makefiles"
+    ],
+    "cmake.configureOnOpen": true,
     "cmake.configureOnEdit": false,
+    "cmake.automaticReconfigure": false,
+    "cmakeExplorer.autodetectBuildDirs": true,
+    "cmakeIntelliSense.loggingLevel": "debug",
     "editor.fontFamily": "Iosevka Nerd Font Mono",
     "editor.fontSize": 16,
     "editor.fontWeight": "500",
@@ -16,9 +23,8 @@
                 ],
                 "settings": {
                     "fontStyle": "italic"
-                },
-            },
-        
+                }
+            }
         ]
     },
     "editor.semanticTokenColorCustomizations": {
@@ -31,11 +37,17 @@
     "terminal.integrated.fontSize": 16,
     "terminal.integrated.fontWeight": "500",
     "terminal.integrated.suggest.inlineSuggestion": "alwaysOnTop",
-    "terminal.integrated.suggest.enabled": true,
-    "cmake.configureOnOpen": false,
-    "cmake.automaticReconfigure": false,
-    "cmakeExplorer.autodetectBuildDirs": true,
-    "cmakeIntelliSense.loggingLevel": "debug",
+    "terminal.integrated.suggest.enabled": false,
     "workbench.colorTheme": "GitHub Dark Dimmed",
-    "C_Cpp.errorSquiggles": "disabled",
+    "clangd.path": "/usr/bin/clangd",
+    "clangd.arguments": [
+        "--background-index",
+        "--clang-tidy",
+        "--header-insertion=never",
+        "--completion-style=detailed"
+    ],
+    "clangd.fallbackFlags": [
+        "-std=c++20"
+    ],
+    "C_Cpp.intelliSenseEngine": "Disabled"
 }
